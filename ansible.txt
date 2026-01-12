@@ -1,0 +1,3 @@
+---
+- host name: local host
+- name: Sunil
